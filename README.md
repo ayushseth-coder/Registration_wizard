@@ -8,9 +8,11 @@ FinTech applications.
 The goal of this sprint is to design a user-friendly onboarding flow
 that collects user data step-by-step instead of using a long single form.
 
-## live Demo Link-
+## live Demo (Vercel) Link- 
+" https://registration-wizard-neon-sigma.vercel.app/ "
 
 ## Repository Link-
+" https://github.com/ayushseth-coder/Registration_wizard.git "
 ---
 
 ## Engineering Objective
